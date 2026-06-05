@@ -236,6 +236,15 @@ const App = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
                 Aprenda uma Habilidade que Pode Gerar Renda Todos os Meses
               </h1>
+
+              <div className="md:hidden overflow-hidden rounded-2xl border border-white/10 bg-white/5 shadow-2xl backdrop-blur-sm">
+                <img
+                  src="https://i.ibb.co/ycv6BYZz/foto-menino.png"
+                  alt="Aluno em ambiente tecnológico da Jornada Info 10K"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+
               <p className="text-xl md:text-2xl text-blue-200">
                 Formatando Computadores e Notebooks
               </p>
